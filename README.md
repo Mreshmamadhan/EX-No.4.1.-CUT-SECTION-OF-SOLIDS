@@ -14,15 +14,13 @@ To create the solid model from given drawing and section the solid model
 ## ❖  At the edge of the line draw a two circles of diameter 12mm and radius 15mm 
 ## ❖ At mid point draw 3 circles of diameter 20mm ,30mm and 50mm 
 ## ❖ Draw a line that connect outer circle that formed in mid point and the outer circle that is formed at edge of the line 
-## ❖ Mirror it to the  opposite side 
-<img width="691" height="627" alt="Screenshot 2026-11-27 160825" src="https://github.com/user-attachments/assets/3dc610d9-2200-47d6-a786-341c39d2857f" />
+## ❖ Mirror it to the  opposite side <img width="691" height="627" alt="Screenshot 2026-11-27 160825" src="https://github.com/user-attachments/assets/3dc610d9-2200-47d6-a786-341c39d2857f" />
 ## ❖ Click finish sketch  
 ## ❖ Then extrude  only the side part  for 10mm exclude the  
 ## ❖ Then now extrude the middle circles for 28mm 
 ## ❖ Select the left side view  
 ## ❖ 12mm from the top draw a circle of diameter 6mm 
 ## ❖ Click  create >click hole > select the circle and make a hole
-
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
@@ -31,6 +29,5 @@ To create the solid model from given drawing and section the solid model
 <img width="1018" height="757" alt="Screenshot 2026-12-01 122600" src="https://github.com/user-attachments/assets/70c29154-ae9a-4d57-8584-094df55e6537" />
 
 ## RESULT:
-
 Thus, the cut section for solid model is created.
 
